@@ -1,7 +1,7 @@
 ##
 Hey there 👋
 
-I'm Jessica, a Sophomore Computer Science Undergraduate scholar attending Howard University.
+I'm Jessica, a sophomore Computer Science student attending Howard University.
 
 I am interested in pursuing a career specializing in Cybersecurity, with an interest in law, governance, and policy.
 
