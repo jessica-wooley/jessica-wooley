@@ -1,5 +1,10 @@
-## Hi there 👋
-
+## Hey there 👋
+## I'm Jessica, a Sophomore Computer Science Undergraduate scholar attending Howard University.
+## I am interested in pursuing a career specializing in Cybersecurity, with an interest in law, governance, and policy.
+## I am currently building projects (using Python and C++) that aim to target my interest while helping me grow technically.
+## How to reach me: 
+## Linkedin Profile: https://www.linkedin.com/in/jessica-m-wooley/
+## Email: jessicamwooley@gmail.com
 <!--
 **jessica-wooley/jessica-wooley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
