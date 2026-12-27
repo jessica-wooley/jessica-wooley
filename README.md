@@ -3,11 +3,11 @@ Hey there 👋
 
 I'm Jessica, a sophomore Computer Science student attending Howard University.
 
-I am interested in pursuing a career specializing in Cybersecurity, with an interest in law, governance, and policy.
+I am interested in pursuing a career specializing in Cybersecurity, with an interest in law, governance, research, and policy.
 
 I am currently building projects that aim to target my interest while helping me grow technically.
 ## 
-Tools & Tech
+Tools Used
 
 - Create projects using Python
 - Create projects using C++
