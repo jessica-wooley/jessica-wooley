@@ -7,7 +7,7 @@ I am interested in pursuing a career specializing in Cybersecurity, with an inte
 
 I am currently building projects that aim to target my interest while helping me grow technically.
 ## 
-Tools Used
+Tools Used 🛠️:
 
 - Create projects using Python
 - Create projects using C++
